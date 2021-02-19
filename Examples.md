@@ -1,3 +1,3 @@
 # Examples by users
 
-<your stuff>
+your stuff
