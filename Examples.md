@@ -1,6 +1,4 @@
-# Examples
-
-## A full fledged atmospheric system with a tkinter-GUI
+# A full fledged atmospheric system with a tkinter-GUI
 https://github.com/rafaeldcampbell/fuzzylogic/blob/master/inferenceSystem.py
 
 and presentation:
